@@ -1,0 +1,200 @@
+/* A small reset so the page starts consistently. Leave these three rules. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #172554; background: #ffffff; }
+img { max-width: 100%; height: auto; }
+
+/* Your palette. Change the values, then use the variables below. */
+:root {
+  --accent: #1d4ed8;
+  --accent-soft: #eaf0fd;
+}
+
+/* Your styles start here. */
+
+/* GENERAL PAGE STYLE */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: #173f35;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #b7dfb0;
+}
+
+/* MAIN CONTENT */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  padding: 35px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* HEADINGS */
+h2 {
+  color: #173f35;
+  font-size: 28px;
+  margin-top: 0;
+}
+
+h3 {
+  color: #287451;
+  margin-top: 30px;
+}
+
+/* BICYCLE IMAGE */
+img {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  margin: 25px auto 0;
+  border-radius: 12px;
+}
+
+/* PRICE LIST */
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* FORMS */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 16px;
+  background-color: white;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #287451;
+}
+
+/* BUTTON */
+button {
+  background-color: #287451;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 22px;
+}
+
+button:hover {
+  background-color: #173f35;
+}
+
+/* PRICE ESTIMATE */
+output {
+  font-weight: bold;
+  color: #287451;
+  font-size: 22px;
+}
+
+/* BOOKING MESSAGE */
+#message {
+  color: #287451;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+  background-color: #173f35;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* MOBILE FRIENDLY */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  main {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 22px;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+}
