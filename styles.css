@@ -198,3 +198,7 @@ footer p {
     font-size: 23px;
   }
 }
+#prices li {
+  color: #0b6e4f;
+  font-weight: 700;
+}
